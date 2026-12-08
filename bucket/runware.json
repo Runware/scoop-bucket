@@ -1,19 +1,19 @@
 {
-    "version": "3.7.0",
+    "version": "3.8.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Runware/runware-cli/releases/download/v3.7.0/runware_windows_amd64.zip",
+            "url": "https://github.com/Runware/runware-cli/releases/download/v3.8.0/runware_windows_amd64.zip",
             "bin": [
                 "runware.exe"
             ],
-            "hash": "5d0920d9bd1376b060981bf41eb36aacefef5b28402bd94be93cb30cb3c8b027"
+            "hash": "95d2b682ae23cb0c908e8781a6969184f3fbf2d968c65d3f94c3f636a53a65e1"
         },
         "arm64": {
-            "url": "https://github.com/Runware/runware-cli/releases/download/v3.7.0/runware_windows_arm64.zip",
+            "url": "https://github.com/Runware/runware-cli/releases/download/v3.8.0/runware_windows_arm64.zip",
             "bin": [
                 "runware.exe"
             ],
-            "hash": "3d08883ea87d4be5eae0c42a9b790b7d40b8df6f857e5a51954e09f425146fa1"
+            "hash": "4e7cf971e82885a66399b2b92b93e66143489ac8167fff742387ba15fbe4ca79"
         }
     },
     "homepage": "https://runware.ai",
